@@ -21,8 +21,9 @@ A premium car-wallpaper app for Android and iPhone.
 ## Build status
 - [x] Product direction agreed
 - [x] Cross-platform architecture selected
-- [ ] Flutter app shell
-- [ ] Wallpaper catalogue and preview
+- [x] Flutter app shell (initial discovery UI)
+- [x] Starter catalogue, category filters and preview sheet
+- [ ] Real wallpaper media and full-screen playback
 - [ ] Android live wallpaper service
 - [ ] iOS Live Photo export
 - [ ] Premium access and purchases
